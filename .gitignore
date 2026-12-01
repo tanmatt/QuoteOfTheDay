@@ -91,6 +91,9 @@ env.bak/
 venv.bak/
 .idea
 
+# VS Code
+.vscode/
+
 # Spyder project settings
 .spyderproject
 .spyproject
